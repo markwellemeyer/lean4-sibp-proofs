@@ -1,0 +1,10 @@
+name = "lean4-sibp-proofs"
+version = "0.1.0"
+defaultTargets = ["lean4-sibp-proofs"]
+
+[[lean_lib]]
+name = "Lean4SibpProofs"
+
+[[lean_exe]]
+name = "lean4-sibp-proofs"
+root = "Main"
